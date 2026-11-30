@@ -18,13 +18,13 @@ BASE = ["Category", "Product", "Function", "Vendor", "Source", "Verification"]
 # Add a checkbox by adding a column to products.csv; no code change needed.
 # README section order. Categories not listed here follow alphabetically.
 ORDER = [
-    "ICF Blocks", "Bracing", "Fasteners: Facebook / Vendor Word of Mouth", "Bucking", "Rebar", "Waterproofing & Drainage",
+    "Associations", "ICF Blocks", "Bracing", "Fasteners: Facebook / Vendor Word of Mouth", "Bucking", "Rebar", "Waterproofing & Drainage",
     "Concrete Placement", "Footings & Forming", "Under-Slab", "Flooring & Decking", "Roofing",
     "Structural Connections & Anchoring", "Air & Weather Barriers",
     "Radon & Termite (The concrete eating ones) Protection", "Electrical & Penetrations",
     "Finish Attachment Systems", "Reflective Siding & Coatings", "Masonry Veneer & Brick Ledge", "Doors, Jambs & Trim",
     "Adhesives & Sealants", "Sheathing & Boards", "Foam Cutting & Shaping",
-    "Tools & Accessories", "Drafting & Design", "Pools", "Associations", "Windows & Glass",
+    "Tools & Accessories", "Drafting & Design", "Pools", "Windows & Glass",
 ]
 FLAGS = []
 MARK = {"": "", "Y": "✓", "O": "Only"}

@@ -6,6 +6,12 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 
 **EPS compatibility:** Solvent-based coatings, primers and adhesives can dissolve EPS. Use products the form maker approves.
 
+## Associations
+
+| Product | Function | Vendor | Source |
+|---|---|---|---|
+| WICFA | Industry association | [Link](https://wicfa.org) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
+
 ## ICF Blocks
 
 ✓ means the maker sells its own version. Only means it's the only format they make. Blank means not confirmed, so check the maker's site or the [ICF Builder comparison chart](https://icfmag.com/wp-content/uploads/2017/09/ICF_Comp_Chart.pdf).
@@ -329,12 +335,6 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 | Basecrete | Flexible cementitious waterproofing and bond coat; Xtreme version is fiber-reinforced. Maker lists ICF and EPS substrates | [Link](https://www.basecretetechnologies.com/en-us) | [Reference](https://a.storyblok.com/f/287216593115484/x/1a5fd12119/basecretextreme_sellsheet_2025_final-digi.pdf) |
 | Cefil Pool | 60-mil reinforced PVC pool membrane | [Link](https://cefilpool.com/) | [Reference](https://cefilpool.com/) |
 | RENOLIT ALKORPLAN | Reinforced PVC pool membranes | [Link](https://www.renolit.com/en/company/market-units/pool) | [Reference](https://www.renolit.com/en/company/market-units/pool) |
-
-## Associations
-
-| Product | Function | Vendor | Source |
-|---|---|---|---|
-| WICFA | Industry association | [Link](https://wicfa.org) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
 
 ## Windows & Glass
 
