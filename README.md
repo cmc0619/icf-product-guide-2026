@@ -345,6 +345,7 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 | Eko-Okna | Polish uPVC tilt-and-turn windows | [Link](https://ekookna.pl/) | [Reference](https://ekookna.pl/) |
 | EnerLux | Fiberglass windows and doors | [Link](https://enerluxwindows.com/) | [Reference](https://enerluxwindows.com/) |
 | Fibertec | Canadian fiberglass windows and doors | [Link](https://www.fibertec.com/) | [Reference](https://www.fibertec.com/) |
+| Loewen Tilt-Turn | Wood tilt-and-turn windows (Custom Shop); inswing, opens side-hinged or tilts in at the top | [Link](https://www.loewen.com/) | [Reference](https://www.loewen.com/custom-shop/tilt-turn-windows/) |
 | Marvin Essential | Fiberglass windows (formerly Integrity) | [Link](https://www.marvin.com/) | [Reference](https://www.marvin.com/products/collections/essential) |
 | Oknoplast | Polish uPVC tilt-and-turn windows | [Link](https://oknoplast.com/) | [Reference](https://oknoplast.com/) |
 | Pella Impervia | Fiberglass windows | [Link](https://www.pella.com/) | [Reference](https://www.pella.com/windows/impervia/) |
