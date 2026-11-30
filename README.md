@@ -47,7 +47,9 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 |---|---|---|---|
 | A-1 Duplex Screw (Pow-R-Wall) | Duplex screws for ICF | [Link](http://www.a1duplexscrew.com/) | [Reference](https://www.powrwall.com/resources/technical-library) |
 | Clearco duplex and specialty screws (Pow-R-Wall) | ICF fasteners; Clearco also offers a primerless peel-and-stick membrane | [Link](https://www.clearcofasteners.com/) | [Reference](https://www.powrwall.com/resources/technical-library) |
+| DUPLEX Screws (BuildBlock) (Facebook) | Reusable temporary formwork screw with an orange double hex head; 1-5/8 and 2-3/4 in.; not for permanent or engineered connections | [Link](https://duplexscrew.com/) | [Reference](https://buildblock.com/products/accessories/duplex-screws/) |
 | HEXDRIVE PRO (Facebook) | Reusable #10 ICF screw: deep hex drive, integrated washer head, thread for thin plastic webs; made in Canada | [Link](https://www.hexdrivepro.com/) | [Reference](https://www.hexdrivepro.com/) |
+| Little Johnson (Facebook) | Reusable 1-3/4 in. formwork screw with 5/16 in. square duplex head, for stake to form board | [Link](https://johnsonscrew.com/) | [Reference](https://johnsonscrew.com/product/little-johnson/) |
 | Nudura Hex Head Screw with Washer (Tremco) (Facebook) | #10 hex-head screws, 2 to 3 in., for strapping, bucks and bracing on ICF | [Link](https://www.nudura.com/products/hex-head-screw-with-washer) | [Reference](https://www.nudura.com/products/hex-head-screw-with-washer) |
 | Screw Products YTX (Facebook) | Torx countersunk screws for fastening sheathing to ICF webs | [Link](https://screw-products.com) | [Reference](https://screw-products.com) |
 | Simpson Strong-Tie 2.5 in. framing screws (Facebook) | Framing screws for furring strips into ICF webs | [Link](https://www.strongtie.com) | [Reference](https://www.strongtie.com) |
@@ -237,7 +239,9 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 
 | Product | Function | Vendor | Source |
 |---|---|---|---|
+| EMCO Seamless Steel Siding | Galvanized steel siding; Kynar 500 / Hylar 5000 finish with ceramic infrared-reflective pigments | [Link](https://www.emcobuildingproducts.com/) | [Reference](https://www.emcobuildingproducts.com/Seamless-Steel-Siding) |
 | Mastic SolarDefense siding | Vinyl siding with a heat-reflecting cooling compound so dark colors resist heat distortion | [Link](https://www.plygem.com/mastic/siding-materials/solar-defense/) | [Reference](https://www.plygem.com/mastic/siding-materials/solar-defense/) |
+| PAC-CLAD Cool Colors | Metal wall panel finishes with published solar reflectance and emittance per color | [Link](https://www.pac-clad.com/products/metal-wall-panels/) | [Reference](https://www.pac-clad.com/sustainability/cool-colors/) |
 | ProVia Tri-Pigment Reflective siding | Vinyl siding with inorganic heat-reflecting pigments | [Link](https://www.provia.com/siding/technology/) | [Reference](https://www.provia.com/siding/technology/) |
 | Royal Chromatix siding | Vinyl siding with infrared-reflecting pigments that cut heat buildup | [Link](https://www.westlakeroyalbuildingproducts.com/siding-and-accessories/royal-siding/royal-residential-siding) | [Reference](https://www.westlakeroyalbuildingproducts.com/siding-and-accessories/royal-siding/royal-residential-siding) |
 | Sherwin-Williams VinylSafe paint | Paint colors formulated so vinyl siding can go darker without warping | [Link](https://www.sherwin-williams.com/architects-specifiers-designers/education/paint-and-color-technology/sw-art-pro-vinylsafecolortech.html) | [Reference](https://www.sherwin-williams.com/architects-specifiers-designers/education/paint-and-color-technology/sw-art-pro-vinylsafecolortech.html) |
@@ -247,12 +251,6 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 | Product | Function | Vendor | Source |
 |---|---|---|---|
 | FERO ICF Brick Tie and FAST | Through-form brick ties; brackets offsetting steel shelf angles through EPS | [Link](https://ferocorp.com) | [Reference](https://www.strongholdicf.com/wp-content/uploads/2022/09/fero-icf-brick-tie-bulletin.pdf) |
-
-## Windows & Glass
-
-| Product | Function | Vendor | Source |
-|---|---|---|---|
-| CLiC | Switchable privacy glass; liquid crystal on the glass, no film; clear to private in under 100 ms; built into the inner pane of an insulating glass unit; sold through window makers | [Link](https://www.clicglass.com/) | [Reference](https://www.clicglass.com/faq/) |
 
 ## Doors, Jambs & Trim
 
@@ -332,6 +330,22 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 | Product | Function | Vendor | Source |
 |---|---|---|---|
 | WICFA | Industry association | [Link](https://wicfa.org) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
+
+## Windows & Glass
+
+| Product | Function | Vendor | Source |
+|---|---|---|---|
+| Alpen Zenith and Tyrol | High-performance fiberglass (Zenith) and uPVC (Tyrol) windows | [Link](https://www.thinkalpen.com/) | [Reference](https://www.thinkalpen.com/zenith-residential-windows) |
+| Andersen 100 and 400 Series | Composite (100) and wood-clad (400) windows | [Link](https://www.andersenwindows.com/) | [Reference](https://www.andersenwindows.com/windows-and-doors/series/400-series) |
+| CLiC | Switchable privacy glass; liquid crystal on the glass, no film; clear to private in under 100 ms; built into the inner pane of an insulating glass unit; sold through window makers | [Link](https://www.clicglass.com/) | [Reference](https://www.clicglass.com/faq/) |
+| Drutex | Polish uPVC tilt-and-turn windows, set center-of-wall on brackets | [Link](https://www.drutex.eu/) | [Reference](https://www.drutex.eu/) |
+| Duxton | Canadian fiberglass windows, triple-pane options | [Link](https://www.duxtonwindows.com/) | [Reference](https://www.duxtonwindows.com/) |
+| Eko-Okna | Polish uPVC tilt-and-turn windows | [Link](https://ekookna.pl/) | [Reference](https://ekookna.pl/) |
+| EnerLux | Fiberglass windows and doors | [Link](https://enerluxwindows.com/) | [Reference](https://enerluxwindows.com/) |
+| Fibertec | Canadian fiberglass windows and doors | [Link](https://www.fibertec.com/) | [Reference](https://www.fibertec.com/) |
+| Marvin Essential | Fiberglass windows (formerly Integrity) | [Link](https://www.marvin.com/) | [Reference](https://www.marvin.com/products/collections/essential) |
+| Oknoplast | Polish uPVC tilt-and-turn windows | [Link](https://oknoplast.com/) | [Reference](https://oknoplast.com/) |
+| Pella Impervia | Fiberglass windows | [Link](https://www.pella.com/) | [Reference](https://www.pella.com/windows/impervia/) |
 
 ## Technical research
 
