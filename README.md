@@ -248,6 +248,12 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 |---|---|---|---|
 | FERO ICF Brick Tie and FAST | Through-form brick ties; brackets offsetting steel shelf angles through EPS | [Link](https://ferocorp.com) | [Reference](https://www.strongholdicf.com/wp-content/uploads/2022/09/fero-icf-brick-tie-bulletin.pdf) |
 
+## Windows & Glass
+
+| Product | Function | Vendor | Source |
+|---|---|---|---|
+| CLiC | Switchable privacy glass; liquid crystal on the glass, no film; clear to private in under 100 ms; built into the inner pane of an insulating glass unit; sold through window makers | [Link](https://www.clicglass.com/) | [Reference](https://www.clicglass.com/faq/) |
+
 ## Doors, Jambs & Trim
 
 | Product | Function | Vendor | Source |
