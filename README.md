@@ -233,9 +233,12 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 | Nudura Horizon and Nubase parge coats (Tremco) | Roll, spray or trowel coatings for exposed EPS | [Link](https://www.nudura.com) | [Reference](https://www.nudura.com/cladding-solutions-for-nudura-icf) |
 | Nudura integral fastening strips (Tremco) | Embedded strips for mechanical attachment of interior gypsum and exterior cladding; not attachment to EPS alone | [Link](https://www.nudura.com/icf-education/icf-101) | [Reference](https://www.nudura.com/icf-education/icf-101) |
 | Parex ACF for ICF | Architectural coating and finish assemblies | [Link](https://usa.sika.com/en/construction/plaza-decks/Architectural-Coating-Finishing-Assemblies.html) | [Reference](https://www.powrwall.com/resources/technical-library) |
+| Sider-Crete | Hard-coat colored cement stucco and ICF finish coatings | [Link](https://www.sider-crete.com/) | [Reference](https://www.sider-crete.com/) |
 | Sto stucco | Stucco and EIFS over ICF | [Link](https://www.stocorp.com/stucco/) | [Reference](https://www.powrwall.com/resources/technical-library) |
 | Total Wall | Stucco and EIFS for ICF | [Link](https://totalwall.com/) | [Reference](https://www.powrwall.com/resources/technical-library) |
 | Traditional stucco over mechanically attached lath | Method: fasten lath to approved ICF webs; verify assembly requirements | [Link](https://buildblock.com/asked-answered-applying-stucco-on-buildblock-icf-forms/) | [Reference](https://buildblock.com/asked-answered-applying-stucco-on-buildblock-icf-forms/) |
+| Tuff II (Total Wall) | Premixed 100% acrylic coating for ICF and rigid foam; troweled smooth or textured over mesh | [Link](https://www.totalwall.com/) | [Reference](https://wconline.com/articles/87327-multi-purpose-pre-mixed-coating-total-wall) |
+| U-STUCCO | Stucco finish system for EPS and ICF walls | [Link](https://www.ustucco.com/) | [Reference](https://www.ustucco.com/) |
 
 ## Reflective Siding & Coatings
 
