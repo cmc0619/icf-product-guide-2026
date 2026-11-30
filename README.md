@@ -275,6 +275,23 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 | Extrutech EX1010 / EX7244 | 2-inch jamb extension and optional aluminum nailing fin | [Link](https://epiplastics.com/express-order/) | [Reference](https://epiplastics.com/express-order/) |
 | Stala IFAs | Steel door frames for ICF walls | [Link](https://www.stalaframing.com) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
 
+## Windows & Glass
+
+| Product | Function | Vendor | Source |
+|---|---|---|---|
+| Alpen Zenith and Tyrol | High-performance fiberglass (Zenith) and uPVC (Tyrol) windows | [Link](https://www.thinkalpen.com/) | [Reference](https://www.thinkalpen.com/zenith-residential-windows) |
+| Andersen 100 and 400 Series | Composite (100) and wood-clad (400) windows | [Link](https://www.andersenwindows.com/) | [Reference](https://www.andersenwindows.com/windows-and-doors/series/400-series) |
+| CLiC | Switchable privacy glass; liquid crystal on the glass, no film; clear to private in under 100 ms; built into the inner pane of an insulating glass unit; sold through window makers | [Link](https://www.clicglass.com/) | [Reference](https://www.clicglass.com/faq/) |
+| Drutex | Polish uPVC tilt-and-turn windows, set center-of-wall on brackets | [Link](https://www.drutex.eu/) | [Reference](https://www.drutex.eu/) |
+| Duxton | Canadian fiberglass windows, triple-pane options | [Link](https://www.duxtonwindows.com/) | [Reference](https://www.duxtonwindows.com/) |
+| Eko-Okna | Polish uPVC tilt-and-turn windows | [Link](https://ekookna.pl/) | [Reference](https://ekookna.pl/) |
+| EnerLux | Fiberglass windows and doors | [Link](https://enerluxwindows.com/) | [Reference](https://enerluxwindows.com/) |
+| Fibertec | Canadian fiberglass windows and doors | [Link](https://www.fibertec.com/) | [Reference](https://www.fibertec.com/) |
+| Loewen Tilt-Turn | Wood tilt-and-turn windows (Custom Shop); inswing, opens side-hinged or tilts in at the top | [Link](https://www.loewen.com/) | [Reference](https://www.loewen.com/custom-shop/tilt-turn-windows/) |
+| Marvin Essential | Fiberglass windows (formerly Integrity) | [Link](https://www.marvin.com/) | [Reference](https://www.marvin.com/products/collections/essential) |
+| Oknoplast | Polish uPVC tilt-and-turn windows | [Link](https://oknoplast.com/) | [Reference](https://oknoplast.com/) |
+| Pella Impervia | Fiberglass windows | [Link](https://www.pella.com/) | [Reference](https://www.pella.com/windows/impervia/) |
+
 ## Adhesives & Sealants
 
 | Product | Function | Vendor | Source |
@@ -335,23 +352,6 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 | Basecrete | Flexible cementitious waterproofing and bond coat; Xtreme version is fiber-reinforced. Maker lists ICF and EPS substrates | [Link](https://www.basecretetechnologies.com/en-us) | [Reference](https://a.storyblok.com/f/287216593115484/x/1a5fd12119/basecretextreme_sellsheet_2025_final-digi.pdf) |
 | Cefil Pool | 60-mil reinforced PVC pool membrane | [Link](https://cefilpool.com/) | [Reference](https://cefilpool.com/) |
 | RENOLIT ALKORPLAN | Reinforced PVC pool membranes | [Link](https://www.renolit.com/en/company/market-units/pool) | [Reference](https://www.renolit.com/en/company/market-units/pool) |
-
-## Windows & Glass
-
-| Product | Function | Vendor | Source |
-|---|---|---|---|
-| Alpen Zenith and Tyrol | High-performance fiberglass (Zenith) and uPVC (Tyrol) windows | [Link](https://www.thinkalpen.com/) | [Reference](https://www.thinkalpen.com/zenith-residential-windows) |
-| Andersen 100 and 400 Series | Composite (100) and wood-clad (400) windows | [Link](https://www.andersenwindows.com/) | [Reference](https://www.andersenwindows.com/windows-and-doors/series/400-series) |
-| CLiC | Switchable privacy glass; liquid crystal on the glass, no film; clear to private in under 100 ms; built into the inner pane of an insulating glass unit; sold through window makers | [Link](https://www.clicglass.com/) | [Reference](https://www.clicglass.com/faq/) |
-| Drutex | Polish uPVC tilt-and-turn windows, set center-of-wall on brackets | [Link](https://www.drutex.eu/) | [Reference](https://www.drutex.eu/) |
-| Duxton | Canadian fiberglass windows, triple-pane options | [Link](https://www.duxtonwindows.com/) | [Reference](https://www.duxtonwindows.com/) |
-| Eko-Okna | Polish uPVC tilt-and-turn windows | [Link](https://ekookna.pl/) | [Reference](https://ekookna.pl/) |
-| EnerLux | Fiberglass windows and doors | [Link](https://enerluxwindows.com/) | [Reference](https://enerluxwindows.com/) |
-| Fibertec | Canadian fiberglass windows and doors | [Link](https://www.fibertec.com/) | [Reference](https://www.fibertec.com/) |
-| Loewen Tilt-Turn | Wood tilt-and-turn windows (Custom Shop); inswing, opens side-hinged or tilts in at the top | [Link](https://www.loewen.com/) | [Reference](https://www.loewen.com/custom-shop/tilt-turn-windows/) |
-| Marvin Essential | Fiberglass windows (formerly Integrity) | [Link](https://www.marvin.com/) | [Reference](https://www.marvin.com/products/collections/essential) |
-| Oknoplast | Polish uPVC tilt-and-turn windows | [Link](https://oknoplast.com/) | [Reference](https://oknoplast.com/) |
-| Pella Impervia | Fiberglass windows | [Link](https://www.pella.com/) | [Reference](https://www.pella.com/windows/impervia/) |
 
 ## Technical research
 

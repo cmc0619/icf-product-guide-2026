@@ -22,9 +22,9 @@ ORDER = [
     "Concrete Placement", "Footings & Forming", "Under-Slab", "Flooring & Decking", "Roofing",
     "Structural Connections & Anchoring", "Air & Weather Barriers",
     "Radon & Termite (The concrete eating ones) Protection", "Electrical & Penetrations",
-    "Finish Attachment Systems", "Reflective Siding & Coatings", "Masonry Veneer & Brick Ledge", "Doors, Jambs & Trim",
+    "Finish Attachment Systems", "Reflective Siding & Coatings", "Masonry Veneer & Brick Ledge", "Doors, Jambs & Trim", "Windows & Glass",
     "Adhesives & Sealants", "Sheathing & Boards", "Foam Cutting & Shaping",
-    "Tools & Accessories", "Drafting & Design", "Pools", "Windows & Glass",
+    "Tools & Accessories", "Drafting & Design", "Pools",
 ]
 FLAGS = []
 MARK = {"": "", "Y": "✓", "O": "Only"}
