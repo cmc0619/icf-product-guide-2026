@@ -53,7 +53,7 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 |---|---|---|---|
 | #2 Robertson screws, greased heads (Facebook) | Square-drive screws for formwork; grease in the drive recess so concrete doesn't pack the head | — | [Reference](https://www.facebook.com/reel/1613643926346512/) |
 | A-1 Duplex Screw (Pow-R-Wall) | Duplex screws for ICF | [Link](http://www.a1duplexscrew.com/) | [Reference](https://www.powrwall.com/resources/technical-library) |
-| Clearco duplex and specialty screws (Pow-R-Wall) | ICF fasteners; Clearco also offers a primerless peel-and-stick membrane | [Link](https://www.clearcofasteners.com/) | [Reference](https://www.powrwall.com/resources/technical-library) |
+| Clearco ICF Forming Screws (Pow-R-Wall) | Coarse-thread forming screw with loose washer; 1-3/4, 2 and 3 in. | [Link](https://www.clearcofasteners.com/) | [Reference](https://www.powrwall.com/resources/technical-library) |
 | DUPLEX Screws (BuildBlock) (Facebook) | Reusable temporary formwork screw with an orange double hex head; 1-5/8 and 2-3/4 in.; not for permanent or engineered connections | [Link](https://duplexscrew.com/) | [Reference](https://buildblock.com/products/accessories/duplex-screws/) |
 | HEXDRIVE PRO (Facebook) | Reusable #10 ICF screw: deep hex drive, integrated washer head, thread for thin plastic webs; made in Canada | [Link](https://www.hexdrivepro.com/) | [Reference](https://www.hexdrivepro.com/) |
 | Joist hanger screws (Facebook) | Short structural hanger screws used as form screws | — | [Reference](https://www.facebook.com/reel/1613643926346512/) |
