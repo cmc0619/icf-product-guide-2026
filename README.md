@@ -32,6 +32,7 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 | Pow-R-Wall (Resilient Building Products) | Vertical panel forms |  |  |  |  |  |  |  | ✓ | [Link](https://www.powrwall.com) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
 | Quad-Lock | Modular panel forms |  | ✓ |  |  | ✓ | ✓ | Only |  | [Link](https://www.quadlock.com) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
 | Stronghold (Benchmark Foam) | ICF blocks | ✓ | ✓ | ✓ |  |  |  |  | ✓ | [Link](https://www.strongholdicf.com) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
+| Sunforest | Split EPS panels assembled on site, 250 and 280 mm; 350 mm one-piece passive block; white or graphite EPS |  |  |  |  | ✓ |  | ✓ |  | [Link](https://www.icfstech.com/) | [Reference](https://www.icfstech.com/icf-wall-system-graphene/graphite-icf-blocks-product-range/) |
 | SuperForm | EPS blocks | ✓ |  | ✓ | ✓ |  |  |  |  | [Link](https://www.superformicf.com) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
 | TF Forming Systems | Vertical ICF panels with continuous fastening strips |  |  |  |  |  |  |  |  | [Link](https://www.tfsystem.com/) | [Reference](https://www.tfsystem.com/) |
 
