@@ -22,7 +22,7 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 | Alleguard Amvic | EPS blocks | ✓ | ✓ |  | ✓ |  |  |  | ✓ | [Link](https://www.alleguard.com) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
 | BuildBlock | Reversible EPS blocks; 4, 6 and 8 inch standard cores; specialty shapes | ✓ |  | ✓ |  |  | ✓ | ✓ | ✓ | [Link](https://buildblock.com/products/) | [Reference](https://buildblock.com/products/) |
 | Crown ICF | EPS blocks with plastic ties for flat concrete walls. The 7-inch core form measures 16 × 48 × 11¼ inches overall |  |  |  |  |  |  |  |  | [Link](https://www.crownicf.com/) | [Reference](https://www.crownicf.com/uploads/1/1/8/9/118921339/evaluation.pdf#page=3) |
-| Element ICF | Hybrid preassembled and site-assembled ICF blocks; interchangeable panels and Flexties. Pro Buck (ProBuck) panels frame window and door openings | ✓ | ✓ | ✓ |  | ✓ |  | ✓ | ✓ | [Link](https://elementicf.com/) | [Reference](https://elementicf.com/technical-library/) |
+| Element ICF | Hybrid EPS forms from Logix Brands with interchangeable panels and Flexties. Pro Buck (ProBuck) panels frame window and door openings | ✓ | ✓ | ✓ |  | ✓ |  | ✓ | ✓ | [Link](https://elementicf.com/) | [Reference](https://elementicf.com/technical-library/) |
 | Extrutech FORM | P824 permanent PVC concrete wall forms; manufacturer lists ESR-4250; not conventional EPS ICF |  |  |  |  |  |  |  |  | [Link](https://epiplastics.com/resources/specifications/) | [Reference](https://epiplastics.com/resources/specifications/) |
 | Fox Blocks | EPS wall forms | ✓ | ✓ | ✓ |  |  | ✓ |  |  | [Link](https://www.foxblocks.com) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
 | HercuWall (Tremco) | Prefabricated insulated concrete wall panels |  |  |  |  |  |  |  |  | [Link](https://www.nudura.com/products/hercuwall) | [Reference](https://www.nudura.com/products/hercuwall) |
@@ -49,6 +49,7 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 | Giraffe | Steel alignment braces | [Link](https://www.giraffebracing.com) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
 | Hilltop ICF Bracing | Wall alignment bracing | [Link](https://www.hilltopmanufacturing.com/icf-bracing) | [Reference](https://www.powrwall.com/resources/technical-library) |
 | Plumwall | Adjustable alignment braces | [Link](https://www.plumwall.com) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
+| ReechCraft Panel Jack Pro | ICF wall bracing and alignment system with scaffold brackets | [Link](https://www.reechcraft.com/) | [Reference](https://www.reechcraft.com/wp-content/uploads/2024/06/ReechCraft-PanelJack-OperatorsManual.pdf) |
 | Sunforest ICF Bracing | Standard, foldable and simple wall alignment systems | [Link](https://www.icfstech.com/) | [Reference](https://www.icfstech.com/) |
 | Superior Alignment EX-120 | Wall alignment brace | [Link](https://www.superioralignmentsystems.com/) | [Reference](https://icfmag.com/2012/09/turnbuckle-bracing-a-market-comparison/) |
 | Zont | Lumber-based bracing with Zuckle brackets | [Link](https://fab-form.com/en/zont-icf-bracing/overview/) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
@@ -92,11 +93,13 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 | Helix Steel | Twisted steel micro-reinforcement | [Link](https://www.helixsteel.com/) | [Reference](https://www.powrwall.com/resources/technical-library) |
 | LiteBar (Tremco) | GFRP reinforcement | [Link](https://liteform.com) | [Reference](https://liteform.com/products/litebar/litebar.html) |
 | MST-BAR | Fiberglass rebar | [Link](https://www.mstbar.com/) | [Reference](https://www.powrwall.com/resources/technical-library) |
+| Pirate Rebar | Glass fiber reinforced polymer (GFRP) reinforcing bars | [Link](https://www.piraterebar.com/) | [Reference](https://www.piraterebar.com/) |
 | Pow-R-Bar (Pow-R-Wall) | GFRP reinforcement | [Link](https://www.powrwall.com) | [Reference](https://www.powrwall.com/product) |
 | Rebar Support Products Foundation Footer Chairs | Supports multiple footing bars with clamping saddles | [Link](https://www.rebarsupportproducts.com/plastic-products) | [Reference](https://www.rebarsupportproducts.com/plastic-products) |
 | Rebar Support Products Locking Spacer Wheels | Locking spacers for bars #3 to #6 | [Link](https://www.rebarsupportproducts.com/plastic-products) | [Reference](https://www.rebarsupportproducts.com/plastic-products) |
 | Rebar Support Products Spacer Wheels | Wall and column reinforcement cover spacers; various cover sizes | [Link](https://www.rebarsupportproducts.com/plastic-products) | [Reference](https://www.rebarsupportproducts.com/plastic-products) |
 | SFT-Bar | GFRP reinforcement; ICF compatibility letter | [Link](https://sftec.ca) | [Reference](https://elementicf.com/wp-content/uploads/2026/07/Letter-SFT-Bar-with-Element-ICF-Systems.pdf) |
+| SteelX 5:25 | Twisted steel micro-reinforcement dispersed in concrete | [Link](https://www.steelxrebar.com/) | [Reference](https://www.steelxrebar.com/) |
 | V-ROD | GFRP reinforcement; ICF compatibility letter | [Link](https://pultrall.com) | [Reference](https://elementicf.com/wp-content/uploads/2026/07/Statement-letter-V-ROD-in-Element-ICF-1.pdf) |
 
 ## Waterproofing & Drainage
@@ -110,6 +113,7 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 | Delta-MS | Dimpled drainage membrane | [Link](https://www.dorken.com) | [Reference](https://www.quadlock.com/insulated-concrete-forms/accessories.htm) |
 | DMX AG Foundation Wrap | Air-gap membrane | [Link](https://dmxmembranes.com) | [Reference](https://store.buildblock.com/accessories/waterproofing/) |
 | Hulk Composite | Reinforced coating | [Link](https://hulksystem.com) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
+| Hulk FR SRT basalt textile | Basalt reinforcing fabric embedded in Hulk waterproofing membranes | [Link](https://hulksystem.com/faq/) | [Reference](https://hulksystem.com/faq/) |
 | Hydrostar AG | Air-gap foundation membrane | [Link](https://hydrostarag.com) | [Reference](https://elementicf.com/wp-content/uploads/2025/10/Supporting-Products-100725.pdf) |
 | Hygrothane SwiftProof M 200 | Spray-applied pure polyurea below-grade membrane | [Link](https://www.elastochem.com) | [Reference](https://res.cloudinary.com/elastochem/image/upload/v1752603716/Hygrothane_SwiftProof_M_200_TDS_Rev1_m5dj10.pdf) |
 | IntegraProoF (IntegraSpec) | SBS self-adhered membrane | [Link](https://integraspec.com) | [Reference](https://integraspec.com/wp-content/uploads/2024/05/Integraspec-Catalogue-Eng_23.pdf) |
@@ -120,8 +124,10 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 | Protecto Wrap Universal Primer-Free | Self-adhered membrane | [Link](https://www.protectowrap.com) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
 | Resisto ICF Foundation Membrane | SBS sheet membrane | [Link](https://www.resisto.us) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
 | Rub-R-Wall (Resilient Building Products) | Foundation coatings | [Link](https://rubrwall.com) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
+| SEMCO Liquid Membrane | Liquid-applied waterproofing membrane for crack bridging | [Link](https://www.semcosurfaces.com/liquid-waterproofing-membrane) | [Reference](https://www.semcosurfaces.com/liquid-waterproofing-membrane) |
 | TAMKO TW-60 | Self-adhered membrane | [Link](https://www.tamko.com) | [Reference](https://elementicf.com/wp-content/uploads/2025/10/Supporting-Products-100725.pdf) |
-| TREMDrain DPI (Tremco) | Drainage and membrane protection board | [Link](https://www.nudura.com/below-grade-waterproofing-with-nudura-icf) | [Reference](https://www.nudura.com/below-grade-waterproofing-with-nudura-icf) |
+| TREMDrain 1000 NW / 1000 PF (Tremco) | Vertical drainage boards with nonwoven filter fabric. PF adds a protective film | [Link](https://www.tremcosealants.com/products/tremdrain-1000nw) | [Reference](https://www.tremcosealants.com/products/tremdrain-1000pf) |
+| TREMDrain DPI (Tremco) | Insulating glass-fiber board for drainage and waterproofing membrane protection | [Link](https://www.nudura.com/below-grade-waterproofing-with-nudura-icf) | [Reference](https://www.tremcosealants.com/products/tremdrain-dpi) |
 | TREMdri 160 (Tremco) | Liquid membrane specified for Nudura ICF | [Link](https://www.nudura.com/below-grade-waterproofing-with-nudura-icf) | [Reference](https://www.nudura.com/below-grade-waterproofing-with-nudura-icf) |
 | TREMdri 540 (Tremco) | Self-adhered below-grade membrane for Nudura | [Link](https://www.nudura.com/below-grade-waterproofing-with-nudura-icf) | [Reference](https://www.nudura.com/below-grade-waterproofing-with-nudura-icf) |
 | TUFF-N-DRI (Tremco) | Spray-applied polymer-modified foundation membrane | [Link](https://www.tremcosealants.com) | [Reference](https://www.tremcosealants.com/resource/download/TUFF-N-DRI_Application_Features_and_Benefits.pdf) |
@@ -132,9 +138,13 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 |---|---|---|---|
 | Black Rattler | External form vibrator | [Link](https://www.giraffebracing.com) | [Reference](https://elementicf.com/wp-content/uploads/2025/10/Supporting-Products-100725.pdf) |
 | Durofix vibrator | External form vibrator | [Link](https://www.durofix.com) | [Reference](https://elementicf.com/wp-content/uploads/2025/10/Supporting-Products-100725.pdf) |
+| Euclid Chemical concrete fibers | PSI Fiberstrand microfibers, TUF-STRAND macrofibers and PSI steel fibers for concrete reinforcement | [Link](https://www.euclidchemical.com/) | [Reference](https://www.euclidchemical.com/fileshare/Literature/Brochures/Fiber_Brochure_B63.pdf#page=3) |
 | EVAPRE-RTU | Ready-to-use evaporation retarder for fresh concrete | [Link](https://www.wrmeadows.com) | [Reference](https://www.buildsite.com/pdf/wrmeadows/EVAPRE-RTU-Product-Data-2133379.pdf) |
+| Hydramax (ACIL) | UK line of liquid admixtures that modify Portland cement hydration | [Link](https://www.acil.ltd/about-hydramax/) | [Reference](https://www.acil.ltd/about-hydramax/) |
+| Milwaukee M18 FUEL 2910-20 | Cordless concrete pencil vibrator with a 4-foot shaft | [Link](https://www.milwaukeetool.com/products/details/m18-fuel-4-concrete-pencil-vibrator/2910-20) | [Reference](https://www.milwaukeetool.com/products/details/m18-fuel-4-concrete-pencil-vibrator/2910-20) |
 | Oztec rebar shaker | Vibrator that shakes the rebar to consolidate concrete in ICF cores | [Link](https://www.oztec.com) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
 | Tephra NP | Natural pozzolan for concrete, mined in Colorado | [Link](https://www.crminerals.com/) | [Reference](https://www.crminerals.com/natural-pozzolan-and-fly-ash-products.php) |
+| VEVOR handheld concrete vibrator | Corded pencil vibrator with a flexible shaft for consolidating fresh concrete | [Link](https://www.vevor.com/electric-concrete-vibrator-c_11176/vevor-handheld-concrete-vibrator-800w-electric-vibrator-13000-vpm-electric-concrete-vibrating-tool-with-6-6ft-2m-shaft-rod-portable-pencil-cement-vibrator-remove-air-bubble-and-mix-concrete-p_010466923734) | [Reference](https://www.vevor.com/electric-concrete-vibrator-c_11176/vevor-handheld-concrete-vibrator-800w-electric-vibrator-13000-vpm-electric-concrete-vibrating-tool-with-6-6ft-2m-shaft-rod-portable-pencil-cement-vibrator-remove-air-bubble-and-mix-concrete-p_010466923734) |
 
 ## Footings & Forming
 
@@ -221,6 +231,7 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 | pro clima Tescon Vana | Airtightness tapes | [Link](https://www.proclima.com) | [Reference](https://elementicf.com/wp-content/uploads/2025/10/Supporting-Products-100725.pdf) |
 | Prosoco R-Guard FastFlash | Liquid flashing for rough openings and penetrations | [Link](https://prosoco.com/product/fastflash-roller-grade/) | [Reference](https://www.powrwall.com/resources/technical-library) |
 | SIGA Wigluv | Airtightness tapes | [Link](https://www.siga.swiss) | [Reference](https://elementicf.com/wp-content/uploads/2025/10/Supporting-Products-100725.pdf) |
+| ZIP System Liquid Flash | Fluid-applied flashing for rough openings and transitions. Verify adhesion to the specific ICF substrate | [Link](https://www.huberwood.com/zip-system/liquid-flash) | [Reference](https://www.huberwood.com/zip-system/liquid-flash) |
 
 ## Radon & Termite (The concrete eating ones) Protection
 
@@ -249,10 +260,14 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 
 | Product | Function | Vendor | Source |
 |---|---|---|---|
+| Allura lap siding | Fiber cement lap siding | [Link](https://allurausa.com/products/lap-siding/) | [Reference](https://allurausa.com/products/lap-siding/) |
 | BuildCrete (BuildBlock) | Reinforced coating system for compatible ICF substrates | [Link](https://buildblock.com/asked-answered-applying-stucco-on-buildblock-icf-forms/) | [Reference](https://buildblock.com/asked-answered-applying-stucco-on-buildblock-icf-forms/) |
+| Cor-A-Vent SV-3 | Vent strip for the drainage and ventilation gap behind rainscreen siding | [Link](https://www.cor-a-vent.com/siding-vent-sv-3.cfm) | [Reference](https://www.cor-a-vent.com/siding-vent-sv-3.cfm) |
 | Dryvit Outsulation over Nudura (Tremco) | Exterior insulation finish assembly with moisture-drainage option | [Link](https://tremcocpg.com/our-approach/whole-wall-systems) | [Reference](https://tremcocpg.com/our-approach/whole-wall-systems) |
 | DuRock B2000 | Parging base coat with reinforcing mesh | [Link](https://www.durock.com) | [Reference](https://alleguard.com/wp-content/uploads/Durock-B2000-Data-Sheet.pdf) |
 | Extrutech P1300 / P1600 / P2400 | PVC wall and ceiling liner panels; manufacturer lists ESR-4583; verify assembly scope | [Link](https://epiplastics.com/resources/specifications/) | [Reference](https://epiplastics.com/resources/specifications/) |
+| James Hardie Hardie Plank lap siding | Fiber cement lap siding | [Link](https://www.jameshardie.com/product-catalog/exterior-siding-products/hardie-plank-lap-siding/) | [Reference](https://www.jameshardie.com/product-catalog/exterior-siding-products/hardie-plank-lap-siding/) |
+| LP SmartSide lap siding | Engineered wood lap siding | [Link](https://www.lpcorp.com/products/siding-trim/lap-siding) | [Reference](https://www.lpcorp.com/products/siding-trim/lap-siding) |
 | Master Wall ICF stucco | Stucco systems for ICF | [Link](https://masterwall.com/) | [Reference](https://www.powrwall.com/resources/technical-library) |
 | Multi-Coat | Stucco and coatings for ICF | [Link](https://multicoat.com/waterproofing/) | [Reference](https://www.powrwall.com/resources/technical-library) |
 | Nudura Horizon and Nubase parge coats (Tremco) | Roll, spray or trowel coatings for exposed EPS | [Link](https://www.nudura.com) | [Reference](https://www.nudura.com/cladding-solutions-for-nudura-icf) |
@@ -281,6 +296,7 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 | Product | Function | Vendor | Source |
 |---|---|---|---|
 | FERO ICF Brick Tie and FAST | Through-form brick ties; brackets offsetting steel shelf angles through EPS | [Link](https://ferocorp.com) | [Reference](https://www.strongholdicf.com/wp-content/uploads/2022/09/fero-icf-brick-tie-bulletin.pdf) |
+| Versetta Stone | Mortarless stone veneer panels installed like siding | [Link](https://www.westlakeroyalbuildingproducts.com/siding-and-accessories/versetta-stone/our-products) | [Reference](https://www.westlakeroyalbuildingproducts.com/siding-and-accessories/versetta-stone/our-products) |
 
 ## Doors, Jambs & Trim
 
@@ -292,7 +308,10 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 | Extrutech D9000 / DD9000 | Single and double polymer doors | [Link](https://epiplastics.com/products/Pre-Hung-Doors-Door-Panels/) | [Reference](https://epiplastics.com/products/Pre-Hung-Doors-Door-Panels/) |
 | Extrutech EX1000 / EX1001 | Solid cellular PVC jambs; 4-9/16 and 6-9/16 inch frame options | [Link](https://epiplastics.com/products/Door-Frames-Jambs-Trims/) | [Reference](https://epiplastics.com/products/Door-Frames-Jambs-Trims/) |
 | Extrutech EX1010 / EX7244 | 2-inch jamb extension and optional aluminum nailing fin | [Link](https://epiplastics.com/express-order/) | [Reference](https://epiplastics.com/express-order/) |
+| Neuma Doors | Gliding patio doors with multipoint locking on selected configurations | [Link](https://www.neumadoors.com/doors/gliding-doors/additional-options/) | [Reference](https://www.neumadoors.com/doors/gliding-doors/additional-options/) |
 | Stala IFAs | Steel door frames for ICF walls | [Link](https://www.stalaframing.com) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
+| Sun Doors (Sun Windows & Doors) | Aluminum-clad swing doors with multipoint latching, available in inswing and outswing configurations | [Link](https://sunwindows.com/) | [Reference](https://sunwindows.com/pdf/ProductSheet_SwingDoors.pdf) |
+| Therma-Tru entry doors | Fiberglass and steel exterior door systems | [Link](https://www.thermatru.com/explore-products/door-collections/product-line-comparison/) | [Reference](https://www.thermatru.com/explore-products/door-collections/product-line-comparison/) |
 
 ## Windows & Glass
 
@@ -300,6 +319,7 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 |---|---|---|---|
 | Alpen Zenith and Tyrol | High-performance fiberglass (Zenith) and uPVC (Tyrol) windows | [Link](https://www.thinkalpen.com/) | [Reference](https://www.thinkalpen.com/zenith-residential-windows) |
 | Andersen 100 and 400 Series | Composite (100) and wood-clad (400) windows | [Link](https://www.andersenwindows.com/) | [Reference](https://www.andersenwindows.com/windows-and-doors/series/400-series) |
+| Broga Windows | Distributor of uPVC and aluminum windows with double- and triple-glazing options | [Link](https://brogawindows.com/) | [Reference](https://brogawindows.com/windows/picture-windows) |
 | CLiC | Switchable privacy glass; liquid crystal on the glass, no film; clear to private in under 100 ms; built into the inner pane of an insulating glass unit; sold through window makers | [Link](https://www.clicglass.com/) | [Reference](https://www.clicglass.com/faq/) |
 | Drutex | Polish uPVC tilt-and-turn windows, set center-of-wall on brackets | [Link](https://www.drutex.eu/) | [Reference](https://www.drutex.eu/) |
 | Duxton | Canadian fiberglass windows, triple-pane options | [Link](https://www.duxtonwindows.com/) | [Reference](https://www.duxtonwindows.com/) |
@@ -307,9 +327,11 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 | EnerLux | Fiberglass windows and doors | [Link](https://enerluxwindows.com/) | [Reference](https://enerluxwindows.com/) |
 | Fibertec | Canadian fiberglass windows and doors | [Link](https://www.fibertec.com/) | [Reference](https://www.fibertec.com/) |
 | Loewen Tilt-Turn | Wood tilt-and-turn windows (Custom Shop); inswing, opens side-hinged or tilts in at the top | [Link](https://www.loewen.com/) | [Reference](https://www.loewen.com/custom-shop/tilt-turn-windows/) |
+| Luvindow (Doorwin) | Thermally broken aluminum windows and exterior doors | [Link](https://luvindow.com/pages/about-us) | [Reference](https://luvindow.com/pages/faq) |
 | Marvin Essential | Fiberglass windows (formerly Integrity) | [Link](https://www.marvin.com/) | [Reference](https://www.marvin.com/products/collections/essential) |
 | Oknoplast | Polish uPVC tilt-and-turn windows | [Link](https://oknoplast.com/) | [Reference](https://oknoplast.com/) |
 | Pella Impervia | Fiberglass windows | [Link](https://www.pella.com/) | [Reference](https://www.pella.com/windows/impervia/) |
+| Zola Tilt & Turn | Windows that tilt inward for ventilation or swing inward on side hinges | [Link](https://www.zolawindows.com/tilt-turn) | [Reference](https://www.zolawindows.com/tilt-turn) |
 
 ## Adhesives & Sealants
 
@@ -348,10 +370,12 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 | Product | Function | Vendor | Source |
 |---|---|---|---|
 | Cutting Edge Saw BNCE-20 | Flush rebar cutter | [Link](https://www.bnproducts.com) | [Reference](https://buildblock.com/products/accessories/rebar-cutters/) |
+| ICS FORCE4 diamond chains | Diamond saw chains for concrete and masonry | [Link](https://icsdiamondtools.com/en/concrete-cutting/c/concrete-cutting) | [Reference](https://icsdiamondtools.com/en/concrete-cutting/c/concrete-cutting) |
 | LiteFill (Tremco) | Lightweight EPS fill | [Link](https://liteform.com) | [Reference](https://liteform.com/products/litefill.html) |
 | Norsekem Poly-Dissolve | Chemical removal of sacrificial EPS | [Link](https://www.norsekem.co.uk/wp-content/uploads/Poly-Dissolve-data-sheet.pdf) | [Reference](https://www.norsekem.co.uk/wp-content/uploads/Poly-Dissolve-data-sheet.pdf) |
 | Quiet Denim | Denim insulation | [Link](https://www.quietdeniminsulation.com) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
 | Simply Precast Poly Clean | Chemical removal of sacrificial EPS | [Link](https://simplyprecast.co.uk/wp-content/uploads/2021/04/Poly-Clean-Data-Sheet-2016.pdf) | [Reference](https://simplyprecast.co.uk/wp-content/uploads/2021/04/Poly-Clean-Data-Sheet-2016.pdf) |
+| StudBuddy | Magnetic finder for steel screws or nails behind drywall. Cannot detect bare plastic ICF webs | [Link](https://www.thestudbuddy.com/product/the-studbuddy/) | [Reference](https://www.thestudbuddy.com/product/the-studbuddy/) |
 | TRUEGRID | Permeable paving grid | [Link](https://www.truegridpaver.com) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
 
 ## Drafting & Design
@@ -362,6 +386,7 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 | Dave Gowers Engineering | ICF structural engineering | [Link](https://dgengineering.com) | [Reference](https://www.icfmag.com/pdf_dl/2026/) |
 | IDES Global | ICF structural engineering, licensed in most states | [Link](https://ides-global.com/) | [Reference](https://ides-global.com/) |
 | Innovative Drafting & Design | ICF design | [Link](https://www.buildwithicf.com) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
+| Pliris | Structural engineering and architectural design services for ICF homes | [Link](https://plirisco.com/) | [Reference](https://plirisco.com/) |
 | Rightway Performance Solutions | Third-party Manual J/S/D load calculations and HVAC design | [Link](https://www.rightwayperformancesolutions.com/) | [Reference](https://www.rightwayperformancesolutions.com/) |
 | Robert Klob Designs | ICF stock and custom plans, permit sets, plan reviews and load calcs | [Link](https://www.rkdzns.com/) | [Reference](https://www.rkdzns.com/) |
 | Stafford Designs | Custom ICF home design | [Link](https://stafforddesignsllc.com/) | [Reference](https://stafforddesignsllc.com/) |
