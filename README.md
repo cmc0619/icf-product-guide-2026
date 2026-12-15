@@ -18,9 +18,11 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 
 | Product | Function | Bucks | Brick Ledge | R-Value Inserts | One-Sided | Graphite EPS | Radius | Knockdown | Deck | Vendor | Source |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 360 ICF Block (360ICF) | Interlocking foam wall forms with 6- or 8-inch concrete cores, in straight and 90° corner units |  |  |  |  |  |  |  |  | [Link](https://360icf.com/products) | [Reference](https://360icf.com/products) |
 | Alleguard Amvic | EPS blocks | ✓ | ✓ |  | ✓ |  |  |  | ✓ | [Link](https://www.alleguard.com) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
 | BuildBlock | Reversible EPS blocks; 4, 6 and 8 inch standard cores; specialty shapes | ✓ |  | ✓ |  |  | ✓ | ✓ | ✓ | [Link](https://buildblock.com/products/) | [Reference](https://buildblock.com/products/) |
-| Element ICF | Hybrid preassembled and site-assembled ICF blocks; interchangeable panels and Flexties | ✓ | ✓ | ✓ |  | ✓ |  | ✓ | ✓ | [Link](https://elementicf.com/) | [Reference](https://elementicf.com/technical-library/) |
+| Crown ICF | EPS blocks with plastic ties for flat concrete walls. The 7-inch core form measures 16 × 48 × 11¼ inches overall |  |  |  |  |  |  |  |  | [Link](https://www.crownicf.com/) | [Reference](https://www.crownicf.com/uploads/1/1/8/9/118921339/evaluation.pdf#page=3) |
+| Element ICF | Hybrid preassembled and site-assembled ICF blocks; interchangeable panels and Flexties. Pro Buck (ProBuck) panels frame window and door openings | ✓ | ✓ | ✓ |  | ✓ |  | ✓ | ✓ | [Link](https://elementicf.com/) | [Reference](https://elementicf.com/technical-library/) |
 | Extrutech FORM | P824 permanent PVC concrete wall forms; manufacturer lists ESR-4250; not conventional EPS ICF |  |  |  |  |  |  |  |  | [Link](https://epiplastics.com/resources/specifications/) | [Reference](https://epiplastics.com/resources/specifications/) |
 | Fox Blocks | EPS wall forms | ✓ | ✓ | ✓ |  |  | ✓ |  |  | [Link](https://www.foxblocks.com) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
 | HercuWall (Tremco) | Prefabricated insulated concrete wall panels |  |  |  |  |  |  |  |  | [Link](https://www.nudura.com/products/hercuwall) | [Reference](https://www.nudura.com/products/hercuwall) |
@@ -28,12 +30,15 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 | Izodom | EPS ICF blocks; Polish manufacturer; US supply not established |  |  |  |  |  |  |  |  | [Link](https://izodom.com) | [Reference](https://izodom.com) |
 | LiteForm (Tremco) | Folding preassembled insulated concrete forms |  |  |  |  |  |  |  | ✓ | [Link](https://liteform.com/) | [Reference](https://liteform.com/) |
 | Nudura (Tremco) | Insulated concrete forms | ✓ |  | ✓ |  |  |  |  | ✓ | [Link](https://www.nudura.com) | [Reference](https://icf-ma.org/about-the-icfma/primary-members/) |
+| Polycrete Big Block | Foldable EPS wall forms with embedded steel wire mesh |  |  |  |  |  |  |  |  | [Link](https://www.polycrete.com/en/bigblock) | [Reference](https://www.polycrete.com/en/bigblock) |
 | PolySteel | EPS forms with steel ties; UK supplier; US supply not established |  |  |  |  |  |  |  |  | [Link](https://polysteel.co.uk/about-us/) | [Reference](https://polysteel.co.uk/about-us/) |
 | Pow-R-Wall (Resilient Building Products) | Vertical panel forms |  |  |  |  |  |  |  | ✓ | [Link](https://www.powrwall.com) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
-| Quad-Lock | Modular panel forms |  | ✓ |  |  | ✓ | ✓ | Only |  | [Link](https://www.quadlock.com) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
+| Quad-Lock | Modular panel forms |  | ✓ |  |  | ✓ | ✓ | Only | ✓ | [Link](https://www.quadlock.com) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
+| R-Blocks (rBlocks) | Stay-in-place polyurethane foam forms for reinforced concrete walls |  |  |  |  |  |  |  |  | [Link](https://www.rblocksusa.com/) | [Reference](https://www.rblocksusa.com/) |
+| Rhino Form Full Height ICF (Rhinoform) | Full-height EPS wall forms with custom dimensions and angles |  |  |  |  |  |  |  |  | [Link](https://rhinoformicf.com/home/rhinoformicf/) | [Reference](https://rhinoformicf.com/home/rhinoformicf/) |
 | Stronghold (Benchmark Foam) | ICF blocks | ✓ | ✓ | ✓ |  |  |  |  | ✓ | [Link](https://www.strongholdicf.com) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
 | Sunforest | Split EPS panels assembled on site, 250 and 280 mm; 350 mm one-piece passive block; white or graphite EPS |  |  |  |  | ✓ |  | ✓ |  | [Link](https://www.icfstech.com/) | [Reference](https://www.icfstech.com/icf-wall-system-graphene/graphite-icf-blocks-product-range/) |
-| SuperForm | EPS blocks | ✓ |  | ✓ | ✓ |  |  |  |  | [Link](https://www.superformicf.com) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
+| SuperForm | EPS blocks. Gorilla Buck fits 6- and 8-inch SuperForm walls | ✓ |  | ✓ | ✓ |  |  |  |  | [Link](https://www.superformicf.com) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
 | TF Forming Systems | Vertical ICF panels with continuous fastening strips |  |  |  |  |  |  |  |  | [Link](https://www.tfsystem.com/) | [Reference](https://www.tfsystem.com/) |
 
 ## Bracing
@@ -70,9 +75,11 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 | Product | Function | Vendor | Source |
 |---|---|---|---|
 | AdvanTech ripped bucks | Site-made bucks ripped from AdvanTech panels | [Link](https://www.huberwood.com/advantech) | [Reference](https://www.huberwood.com/advantech) |
+| BuildBuck (BuildBlock) | Insulated window and door buck for 4-, 6- and 8-inch ICF cores with 2½-inch foam panels | [Link](https://buildblock.com/products/buildbuck/) | [Reference](https://buildblock.com/products/buildbuck/) |
 | Burmon SBBB Buck Brace | Temporary bracing for window and door openings during placement | [Link](https://burmon.com/icf-solutions/) | [Reference](https://burmon.com/icf-solutions/) |
 | LSL / LVL engineered lumber bucks | Engineered lumber bucks that resist the warping common with PT lumber | — | [Reference](https://www.nudura.com/blog/window-bucks-for-icf-construction) |
 | "NoBuck" | Buckless window installation; temporary form removed, frame anchored to concrete, backer rod and silicone seals; 5000 Pa lab / 700 Pa field water test | [Link](https://www.bchousing.org/) | [Reference](https://www.bchousing.org/publications/ICF-Field-Test-Report.pdf) |
+| PreBuck (Tremco) | Laminated strand lumber bucks for window and door openings in concrete walls | [Link](https://www.tremcosealants.com/systems/prebuck) | [Reference](https://www.tremcosealants.com/systems/prebuck) |
 | PT Firewood | "But why?!" - When only the worst wood will do | [Link](https://www.84lumber.com) | [Reference](https://podcasts.apple.com/us/podcast/the-build-with-icf-podcast/id1668412729) |
 | ThermalBuck | EPS buck with a polyurethane shell for window and door perimeters | [Link](https://thermalbuck.com) | [Reference](https://icc-es.org/wp-content/uploads/report-directory/ESR-3753.pdf) |
 
@@ -149,6 +156,7 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 | Product | Function | Vendor | Source |
 |---|---|---|---|
 | Atlas EPS | EPS rigid insulation board | [Link](https://www.atlasmoldedproducts.com/) | [Reference](https://www.atlasmoldedproducts.com/) |
+| Heat-Sheet | Insulated panels that hold radiant floor tubing in position under a slab | [Link](https://heat-sheet.com/) | [Reference](https://heat-sheet.com/) |
 | Insulfoam EPS | EPS and graphite EPS rigid insulation | [Link](https://www.insulfoam.com/) | [Reference](https://www.insulfoam.com/) |
 | Perminator | Under-slab vapor barrier | [Link](https://www.wrmeadows.com/perminator/) | [Reference](https://www.wrmeadows.com/perminator/) |
 | Stego Wrap | Under-slab vapor barrier, ASTM E1745 Class A | [Link](https://www.stegoindustries.com/stego-wrap-vapor-barriers) | [Reference](https://www.stegoindustries.com/stego-wrap-vapor-barriers) |
@@ -160,13 +168,21 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 
 | Product | Function | Vendor | Source |
 |---|---|---|---|
+| Amdeck (Alleguard Amvic) | Stay-in-place insulated concrete floor and roof forms for multiple supporting wall types | [Link](https://alleguard.com/products/construction/icf/amdeck/) | [Reference](https://alleguard.com/products/construction/icf/amdeck/) |
+| BuildDeck (BuildBlock) | Stay-in-place EPS forms for cast-in-place or precast concrete floors, roofs and decks | [Link](https://buildblock.com/products/builddeck-floor-roofing/) | [Reference](https://buildblock.com/products/builddeck-floor-roofing/) |
 | Comslab | Long-span deep steel deck composite floor | [Link](https://www.bmp-group.com/products/comslab) | [Reference](https://www.powrwall.com/resources/technical-library) |
 | Crete-Heat | Radiant tubing insulation panels | [Link](https://www.crete-heat.com) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
+| Ecospan (Vulcraft) | Composite floor system with steel joists, steel deck and a concrete slab | [Link](https://vulcraft.com/products/compositejoist) | [Reference](https://vulcraft.ca/catalogues/Ecospan/SPECIFICATIONS.pdf#page=2) |
+| Fortruss (Beaver Thermal Solutions) | EPS deck panels and metal-clad beam forms for suspended concrete floors, roofs and decks | [Link](https://bvrthermal.com/fortruss/) | [Reference](https://bvrthermal.com/fortruss/) |
+| Gyp-Crete Radiant (Maxxon) | Gypsum floor underlayment for embedding radiant heating tubing | [Link](https://maxxon.com/products/gyp-crete-radiant/) | [Reference](https://maxxon.com/products/gyp-crete-radiant/) |
 | Hambro D500 | Composite steel joists | [Link](https://www.canam.com/en/product/hambro-composite-floor-system/) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
 | Insul-Deck | Insulated slab forms | [Link](https://www.insuldeck.com/) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
+| LiteDeck SRS (LiteForm) | Insulated concrete floor and roof forms with steel ribs and EPS decking | [Link](https://liteform.com/products/litedeck/) | [Reference](https://liteform.com/products/litedeck/) |
 | Metwood | Cold-formed steel floor and roof products | [Link](https://www.metwood.com/) | [Reference](https://www.powrwall.com/resources/technical-library) |
+| Quad-Deck (Quad-Lock) | EPS panels with galvanized steel strips for suspended concrete floors and roofs | [Link](https://www.quadlock.com/) | [Reference](https://performanceicf.ca/quad-lock-system-quad-deck/) |
 | Spancrete hollow-core | Precast hollow-core plank | [Link](https://wells.build/solutions/building-systems/structural/) | [Reference](https://elementicf.com/technical-library/) |
 | Speedfloor | Composite suspended concrete floor; galvanized cold-formed steel joists; typical 100 mm slab; manufacturer states no propping; service openings | [Link](https://www.speedfloor.com.au/) | [Reference](https://www.speedfloor.com.au/speedfloor-joist) |
+| Styro Stone floor system (Forjado) | Concrete floor system detailed at the bearing wall with Styro Stone corbel blocks | [Link](https://www.styrostone.es/Detalles_constructivos.html) | [Reference](https://www.styrostone.es/Detalles_constructivos.html) |
 | Super Floor USA | Composite metal decking | [Link](https://www.superfloorusa.com) | [Reference](https://www.icfmag.com/wp-content/uploads/2017/09/ICF-Product-Directory.pdf) |
 | Total Joist | Steel joist floor system; formerly iSpan | [Link](https://www.bailey-structural.com/systems/) | [Reference](https://www.powrwall.com/resources/technical-library) |
 | Trade Ready Floor System | Steel joist floor with concrete deck | [Link](https://www.clarkdietrich.com) | [Reference](https://buildblock.com/how-to-build-an-icf-house/roofing-insulation/) |
@@ -176,6 +192,7 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 | Product | Function | Vendor | Source |
 |---|---|---|---|
 | Kirsch SharkSkin Ultra SA | Self-adhered synthetic roof underlayment | — | [Reference](https://floridabuilding.org/upload/PR_Tech_Docs/FL40958_R0_AE_1_Sharkskin_EVALREPORT.pdf) |
+| ThermoRoof (Thermohouse) | Interlocking EPS roof panels with two embedded steel C-sections | [Link](https://thermohouse.ie/thermoroof/) | [Reference](https://thermohouse.ie/thermoroof/) |
 | ZIP System roof sheathing | OSB roof sheathing with integrated water-resistive barrier; seams taped | [Link](https://www.huberwood.com/zip-system/roof-sheathing) | [Reference](https://www.huberwood.com/zip-system/roof-sheathing) |
 
 ## Structural Connections & Anchoring
@@ -186,6 +203,7 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 | Burmon BHBCON Hurricane Anchor | Direct concrete-to-roof-truss connection | [Link](https://burmon.com/technical/) | [Reference](https://burmon.com/technical/) |
 | Burmon ICFJH | Direct joist hanger without continuous ledger; nominal widths 1.5, 2.5 and 3.5 inches | [Link](https://burmon.com/icf-joist-hanger/) | [Reference](https://burmon.com/icf-joist-hanger/) |
 | Burmon ICFWL / ICFSL | Cast-in wood and steel ledger brackets | [Link](https://burmon.com/icf-ledgers/) | [Reference](https://burmon.com/icf-ledgers/) |
+| EZHangers (Gaets) | Joist and ledger hangers that attach to ICF walls before the concrete pour | [Link](https://gaets.ca/ezhangers) | [Reference](https://gaets.ca/ezhangers) |
 | Simpson Strong-Tie embedded truss anchors | Truss-to-wall straps cast into the concrete | [Link](https://www.strongtie.com/trusstiedownsformasonry_masonryconnectors/category) | [Reference](https://www.powrwall.com/resources/technical-library) |
 | Simpson Strong-Tie ICFVL6 / ICFVL8 | Cast-in ledger connection for wood or steel; select model by foam thickness; wood requires matching W or CW attachment | [Link](https://www.strongtie.com/concrete_miscellaneousconnectors/icfvl6-8_system/p/icfvl) | [Reference](https://www.strongtie.com/concrete_miscellaneousconnectors/icfvl6-8_system/p/icfvl) |
 | Simpson Strong-Tie MAB | Sill plate anchor | [Link](https://www.strongtie.com/mudsillanchors_concreteconnectorsandanchors/mab_anchor/p/mab) | [Reference](https://www.powrwall.com/resources/technical-library) |
@@ -312,8 +330,10 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 | Product | Function | Vendor | Source |
 |---|---|---|---|
 | Ambient MagPanel | Sulfate-based magnesium oxide wall and floor panels | [Link](https://www.ambientbp.com/) | [Reference](https://www.ambientbp.com/pdf/MagPanel-MgCl-vs-MgSO4-Composition.pdf) |
+| Halo Exterra | Graphite polystyrene rigid insulation for above-grade exterior walls | [Link](https://buildwithhalo.com/) | [Reference](https://buildwithhalo.com/wp-content/uploads/2025/11/Exterra-MPDS_10202025.pdf) |
 | NEXGEN MAXTERRA MgO boards | Sulfate-based magnesium oxide sheathing, subfloor and wall board | [Link](https://nexgenbp.com/) | [Reference](https://nexgenbp.com/products) |
 | Styrobar Plus (Element ICF) | EPS board laminated both sides with clear or reflective polypropylene film; wall, roof and below-grade insulation | [Link](https://amcfoam.com/products/styrobar-plus/) | [Reference](https://amcfoam.com/wp-content/uploads/Styrobar-Plus-2025.pdf) |
+| SuperForm MAX+ | Rigid graphite polystyrene insulation for walls, roofs and floors | [Link](https://www.superformicf.com/max-plus-insulation/) | [Reference](https://www.superformicf.com/max-plus-insulation/) |
 
 ## Foam Cutting & Shaping
 
