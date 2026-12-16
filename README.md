@@ -99,6 +99,7 @@ A collection of ICF products sourced from AI scouring the interwebs for my own b
 | Rebar Support Products Locking Spacer Wheels | Locking spacers for bars #3 to #6 | [Link](https://www.rebarsupportproducts.com/plastic-products) | [Reference](https://www.rebarsupportproducts.com/plastic-products) |
 | Rebar Support Products Spacer Wheels | Wall and column reinforcement cover spacers; various cover sizes | [Link](https://www.rebarsupportproducts.com/plastic-products) | [Reference](https://www.rebarsupportproducts.com/plastic-products) |
 | SFT-Bar | GFRP reinforcement; ICF compatibility letter | [Link](https://sftec.ca) | [Reference](https://elementicf.com/wp-content/uploads/2026/07/Letter-SFT-Bar-with-Element-ICF-Systems.pdf) |
+| Sika Speed Dowel | Form-mounted base and cast-in sleeve for aligning slip dowels across concrete slab joints. Round sleeves accept matching smooth dowels or rebar in sizes #4, #5, #6, #7, #9 and #11 | [Link](https://usa.sika.com/en/construction/concrete/concrete-accessories/load-transfer-doweling-systems/speed-dowel.html) | [Reference](https://usa.sika.com/dms/getdocument.get/1da934f3-999f-3ba2-83d8-781783ea79c2/Speed%20Dowel%20Brochure%200811%20reduced.pdf) |
 | SteelX 5:25 | Twisted steel micro-reinforcement dispersed in concrete | [Link](https://www.steelxrebar.com/) | [Reference](https://www.steelxrebar.com/) |
 | V-ROD | GFRP reinforcement; ICF compatibility letter | [Link](https://pultrall.com) | [Reference](https://elementicf.com/wp-content/uploads/2026/07/Statement-letter-V-ROD-in-Element-ICF-1.pdf) |
 
